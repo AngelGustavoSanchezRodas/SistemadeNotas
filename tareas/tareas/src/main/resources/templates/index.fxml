@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="519.0" prefWidth="826.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="gm.tareas.controlador.IndexControlador">
+   <children>
+      <Label layoutX="237.0" layoutY="28.0" prefHeight="70.0" prefWidth="285.0" text="Sistema de Tareas" textFill="#9834bc">
+         <font>
+            <Font name="System Bold" size="30.0" />
+         </font></Label>
+      <TableView fx:id="tareaTabla" layoutX="268.0" layoutY="108.0" onMouseClicked="#cargarTareaFormulario" prefHeight="286.0" prefWidth="508.0">
+        <columns>
+          <TableColumn fx:id="idTareaColumna" prefWidth="77.0" text="ID" />
+            <TableColumn fx:id="responsableTareaColumna" minWidth="9.0" prefWidth="171.0" text="Responsable" />
+            <TableColumn fx:id="estadoTareaColumna" minWidth="0.0" prefWidth="88.0" text="Estatus" />
+          <TableColumn fx:id="nombreTareaColumna" prefWidth="171.0" text="Tarea" />
+        </columns>
+      </TableView>
+      <Pane layoutX="47.0" layoutY="108.0" prefHeight="286.0" prefWidth="210.0">
+         <children>
+            <Label layoutX="23.0" layoutY="32.0" text="Tarea">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+            <TextField fx:id="nombreTareaTexto" layoutX="23.0" layoutY="49.0" />
+            <Label layoutX="31.0" layoutY="101.0" text="Responsable">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+            <Label layoutX="26.0" layoutY="173.0" text="Estatus">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font></Label>
+            <TextField fx:id="responsableTareaTexto" layoutX="29.0" layoutY="118.0" />
+            <TextField fx:id="estatusTareaTexto" layoutX="31.0" layoutY="190.0" />
+         </children>
+      </Pane>
+      <Pane layoutX="68.0" layoutY="411.0" prefHeight="77.0" prefWidth="708.0">
+         <children>
+            <Button fx:id="agregarBoton" layoutX="21.0" layoutY="17.0" mnemonicParsing="false" onAction="#agregarTarea" prefHeight="43.0" prefWidth="106.0" text="Agregar" textFill="#12ab33">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font></Button>
+            <Button fx:id="modificarBoton" layoutX="189.0" layoutY="17.0" mnemonicParsing="false" onAction="#modificarTarea" prefHeight="43.0" prefWidth="106.0" text="Modificar" textFill="#1051dd">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font></Button>
+            <Button fx:id="eliminarBoton" layoutX="354.0" layoutY="17.0" mnemonicParsing="false" onAction="#eliminarTarea" prefHeight="43.0" prefWidth="106.0" text="Eliminar" textFill="#f50a0a">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font></Button>
+            <Button fx:id="LimpiarBoton" layoutX="517.0" layoutY="17.0" mnemonicParsing="false" onAction="#limpiarFormulario" prefHeight="43.0" prefWidth="106.0" text="Limpiar" textFill="#59046f">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font></Button>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>
